@@ -5,7 +5,7 @@ and Hindi (Khuda Edition) — read, search, bookmark, highlight and share verses
 
 ## Download
 
-**[Download Holy-Bible.apk](https://github.com/holybibleapp/holy-bible-apk/raw/main/Holy-Bible.apk)**
+**[Download Holy-Bible.apk](https://github.com/holybibleapp2/holy-bible-apk/raw/main/Holy-Bible.apk)**
 
 Tap the link on your Android phone, open the downloaded file, and allow
 "Install unknown apps" for your browser if asked. No Play Store needed.
